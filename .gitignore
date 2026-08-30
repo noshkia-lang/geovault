@@ -1,0 +1,12 @@
+node_modules/
+dist/
+out/
+.venv/
+__pycache__/
+*.py[cod]
+data/*.sqlite3
+data/*.sqlite3-*
+data/attachments/
+data/references/
+.env
+
